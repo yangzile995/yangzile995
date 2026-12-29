@@ -1,16 +1,16 @@
-## Hi there 👋
+# 你好，我是 yangzile995 👋
 
-<!--
-**yangzile995/yangzile995** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 我是谁
+我是一名计算机相关专业的学生，目前正在学习 Git 与 GitHub 的使用。
 
-Here are some ideas to get you started:
+## 正在学什么
+- Git 的基本操作，包括提交、分支和合并
+- GitHub 仓库的创建、管理与协作
+- Markdown 文档编写
+- 课程项目的版本控制
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 本课程目标
+- 掌握 Git 常用命令和工作流程
+- 能够独立创建并维护 GitHub 仓库
+- 学会编写规范的 README 文档
+- 完成课程实践任务并展示个人学习成果
